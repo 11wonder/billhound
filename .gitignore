@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+dist/
+
+# 本地账单与生成结果，包含个人财务数据，禁止提交
+*.xlsx
+支付宝交易明细*.csv
+示例报告.md
+report.md
+
+.env
+.DS_Store
