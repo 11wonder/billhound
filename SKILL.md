@@ -1,5 +1,5 @@
 ---
-name: bill-subscription-analyzer
+name: billhound
 description: 分析微信支付账单(xlsx)与支付宝交易明细(csv)，识别订阅、自动续费、涨价、跨渠道重复付费和灰色扣款，并输出年化报告。当用户给出微信/支付宝账单文件并要求分析订阅、扣费、续费或"钱花哪了"时使用。
 ---
 

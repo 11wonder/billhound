@@ -33,6 +33,10 @@ pip install pandas openpyxl
 python scripts/analyze_bills.py "微信账单.xlsx" "支付宝明细.csv"
 ```
 
+### 安装为 Codex Skill
+
+把仓库放到 `~/.codex/skills/billhound`，然后在对话里说 `$billhound 分析这两个账单` 即可。
+
 输出完整 Markdown 报告到屏幕。常用参数：
 
 ```bash
